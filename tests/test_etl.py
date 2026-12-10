@@ -11,7 +11,7 @@ def test_load_customers(tmp_path):
         "102,Mary Jones,mary@gmail.com\n"
     )
 
-    df = load_customers(test_file)
+    df = load_customers(test_file) 
 
     assert len(df) == 2
 

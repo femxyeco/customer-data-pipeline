@@ -17,7 +17,7 @@ def main():
 
     file_path = "data/customers.csv"
 
-    customers = load_customers(file_path)
+    customers = load_customers(file_path) 
 
     print(customers.head())
 
