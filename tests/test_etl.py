@@ -15,4 +15,4 @@ def test_load_customers(tmp_path):
 
     assert len(df) == 2
 
-    assert "customer_id" in df.columns
+    assert "customer_id" in df.columns 

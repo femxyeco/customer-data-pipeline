@@ -3,7 +3,7 @@ import pandas as pd
 
 def load_customers(file_path):
     """
-    Load customer records from a CSV file.
+    Load customer records from a CSV file.#
     """
 
     df = pd.read_csv(file_path)
